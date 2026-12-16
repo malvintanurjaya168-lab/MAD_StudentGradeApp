@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "369548005320",
+    "project_id": "mad-finalexam-963a3",
+    "storage_bucket": "mad-finalexam-963a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369548005320:android:9bb94c4fe03b102c4d7afd",
+        "android_client_info": {
+          "package_name": "com.madfinalexam.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCejA8a6cSdJWE-qGBBlQSignw4AYXRXjg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
